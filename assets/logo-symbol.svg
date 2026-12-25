@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 204" role="img" aria-label="GENETEC 심볼">
+  <title>GENETEC symbol</title>
+  <g id="symbol">
+    <!-- top-left solid blue -->
+    <path d="M0 0H88V88H0Z" fill="#5279BF"/>
+    <path d="M88 0L102 14V102L88 88Z" fill="#1E3A6C"/>
+    <path d="M0 88H88L102 102H14Z" fill="#1E3A6C"/>
+    <!-- top-right orange frame -->
+    <path fill-rule="evenodd" d="M116 0H204V88H116Z M136 20H184V68H136Z" fill="#C6603A"/>
+    <path d="M116 0L102 14V102L116 88Z" fill="#8A3D28"/>
+    <path d="M116 88H204L190 102H102Z" fill="#8A3D28"/>
+    <!-- bottom-left orange frame -->
+    <path fill-rule="evenodd" d="M0 116H88V204H0Z M20 136H68V184H20Z" fill="#C6603A"/>
+    <path d="M0 116H88L102 102H14Z" fill="#8A3D28"/>
+    <path d="M88 116L102 102V190L88 204Z" fill="#8A3D28"/>
+    <!-- bottom-right solid blue -->
+    <path d="M116 116H204V204H116Z" fill="#5279BF"/>
+    <path d="M116 116L102 102V190L116 204Z" fill="#1E3A6C"/>
+    <path d="M116 116H204L190 102H102Z" fill="#1E3A6C"/>
+  </g>
+</svg>
